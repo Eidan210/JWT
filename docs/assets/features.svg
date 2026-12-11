@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 222" width="1000" height="222" role="img" aria-labelledby="t d">
+  <title id="t">Lo que hace la API</title>
+  <desc id="d">Registro, contraseñas con Argon2, tokens JWT y documentación</desc>
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .card { fill: #ffffff; stroke: #d1d5db; }
+    .name { fill: #111827; font-size: 22px; font-weight: 700; }
+    .item { fill: #4b5563; font-size: 15px; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #161b22; stroke: #30363d; }
+      .name { fill: #f0f6fc; }
+      .item { fill: #9ca3af; }
+    }
+  </style>
+  <g transform="translate(4.0 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#0891b2"/>
+    <circle cx="44" cy="62" r="22" fill="#0891b2"/>
+    <circle cx="44" cy="55" r="6.5" fill="#fff"/><path d="M31 75 C31 66 57 66 57 75 Z" fill="#fff"/>
+    <text class="name" x="76" y="70">Registro</text>
+    <g class="item">
+      <text x="24" y="120">Valida usuario</text>
+      <text x="24" y="148">y contraseña</text>
+      <text x="24" y="176">409 si ya existe</text>
+    </g>
+  </g>
+  <g transform="translate(256.0 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#7c3aed"/>
+    <circle cx="44" cy="62" r="22" fill="#7c3aed"/>
+    <rect x="33" y="59" width="22" height="16" rx="3" fill="#fff"/><path d="M38 59 V54 A6 6 0 0 1 50 54 V59" fill="none" stroke="#fff" stroke-width="2.4"/>
+    <text class="name" x="76" y="70">Hash</text>
+    <g class="item">
+      <text x="24" y="120">Contraseñas con</text>
+      <text x="24" y="148">pwdlib y Argon2</text>
+      <text x="24" y="176">nunca en texto plano</text>
+    </g>
+  </g>
+  <g transform="translate(508.0 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#d97706"/>
+    <circle cx="44" cy="62" r="22" fill="#d97706"/>
+    <path d="M47 48 L35 65 H44 L41 76 L53 59 H44 Z" fill="#fff"/>
+    <text class="name" x="76" y="70">Tokens</text>
+    <g class="item">
+      <text x="24" y="120">JWT con HS256</text>
+      <text x="24" y="148">expiran a los</text>
+      <text x="24" y="176">60 minutos</text>
+    </g>
+  </g>
+  <g transform="translate(760.0 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#15803d"/>
+    <circle cx="44" cy="62" r="22" fill="#15803d"/>
+    <path d="M44 54 C39 50 33 50 31 51 V73 C33 72 39 72 44 76 C49 72 55 72 57 73 V51 C55 50 49 50 44 54 Z M44 54 V76" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/>
+    <text class="name" x="76" y="70">Docs</text>
+    <g class="item">
+      <text x="24" y="120">Swagger UI</text>
+      <text x="24" y="148">y ReDoc</text>
+      <text x="24" y="176">automáticos</text>
+    </g>
+  </g>
+</svg>

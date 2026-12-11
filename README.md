@@ -31,13 +31,22 @@ API REST construida con **FastAPI** que implementa registro de usuarios, inicio 
 > [!NOTE]
 > Proyecto educativo: los usuarios se guardan en memoria (`usuarios_db`), por lo que se pierden al reiniciar el servidor.
 
+<img src="docs/assets/flow.svg" alt="Registro, login, token JWT y ruta protegida" width="100%"/>
+
 ## Características
+
+<img src="docs/assets/features.svg" alt="Registro, contraseñas con Argon2, tokens JWT y documentación" width="100%"/>
+
+<details>
+<summary><b>Ver todas las funciones</b></summary>
 
 - Registro de usuarios con validación (`username` 3–50 caracteres, `password` 6–100).
 - Hash de contraseñas con `pwdlib` + Argon2.
 - Autenticación con tokens JWT (HS256) que expiran a los 60 minutos.
 - Rutas públicas y rutas protegidas por `Authorization: Bearer <token>`.
 - Documentación interactiva automática (Swagger UI y ReDoc).
+
+</details>
 
 ## Stack
 
