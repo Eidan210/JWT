@@ -1,8 +1,35 @@
-# Campus API segura
+<div align="center">
+
+<a href="https://eidan210.github.io/portafolio-junior/">
+  <img src="docs/assets/banner.svg" alt="Campus API segura" width="100%"/>
+</a>
+
+<br/>
+
+![Python](https://img.shields.io/badge/Python-3-0F766E?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-API_REST-0F766E?style=for-the-badge&logo=fastapi&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-HS256-0F766E?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Argon2](https://img.shields.io/badge/Argon2-pwdlib-0F766E?style=for-the-badge)
+
+**API REST con FastAPI y autenticación por JWT.**<br/>
+Contraseñas hasheadas con Argon2 y rutas protegidas con Bearer token.
+
+[Características](#características) ·
+[Instalación](#instalación) ·
+[Configuración](#configuración) ·
+[Endpoints](#endpoints) ·
+[Limitaciones y mejoras pendientes](#limitaciones-y-mejoras-pendientes)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 API REST construida con **FastAPI** que implementa registro de usuarios, inicio de sesión y rutas protegidas mediante **JWT** (JSON Web Tokens). Las contraseñas se almacenan hasheadas con **Argon2**.
 
-> ⚠️ Proyecto educativo: los usuarios se guardan en memoria (`usuarios_db`), por lo que se pierden al reiniciar el servidor.
+> [!NOTE]
+> Proyecto educativo: los usuarios se guardan en memoria (`usuarios_db`), por lo que se pierden al reiniciar el servidor.
 
 ## Características
 
@@ -116,3 +143,8 @@ curl http://127.0.0.1:8000/perfil -H "Authorization: Bearer <jwt>"
 - `/token` recibe JSON (`UsuarioRegistro`), por lo que el botón *Authorize* de Swagger (que envía form-data OAuth2) no funciona; usar `OAuth2PasswordRequestForm` lo resolvería.
 - Imports sin uso en `main.py` (`opentelemetry.trace.Status`, `OAuth2PasswordRequestForm`) y typo en el mensaje de `/publico` ("Bienvenkido").
 - Añadir tests, rate limiting y refresh tokens.
+
+<div align="center">
+<br/>
+<sub>Hecho por <a href="https://github.com/Eidan210">Eidan210</a> · <a href="https://eidan210.github.io/portafolio-junior/">Ver mi portafolio</a></sub>
+</div>
